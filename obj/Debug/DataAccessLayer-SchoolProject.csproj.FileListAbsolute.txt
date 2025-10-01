@@ -1,0 +1,6 @@
+D:\WinFormProj\DataAccessLayer-SchoolProject\bin\Debug\DataAccessLayer-SchoolProject.dll
+D:\WinFormProj\DataAccessLayer-SchoolProject\bin\Debug\DataAccessLayer-SchoolProject.pdb
+D:\WinFormProj\DataAccessLayer-SchoolProject\obj\Debug\DataAccessLayer-SchoolProject.csproj.AssemblyReference.cache
+D:\WinFormProj\DataAccessLayer-SchoolProject\obj\Debug\DataAccessLayer-SchoolProject.csproj.CoreCompileInputs.cache
+D:\WinFormProj\DataAccessLayer-SchoolProject\obj\Debug\DataAccessLayer-SchoolProject.dll
+D:\WinFormProj\DataAccessLayer-SchoolProject\obj\Debug\DataAccessLayer-SchoolProject.pdb
