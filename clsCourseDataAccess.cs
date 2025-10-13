@@ -61,7 +61,7 @@ namespace DataAccessLayer_SchoolProject
             int PersonID = -1;
             SqlConnection Connection = new SqlConnection(clsDataAccessPath.ConnectionString);
             string Query = "Insert into Courses(CourseCode,CourseName,Description,CreditsHours,ClassID,TeacherID,AcademicYear,IsActive)" +
-                "Values(@CourseCode,@CourseName,@Description,@CreditsHours,@ClassID,@TeacherID,@AcademicYear,@IsActive)" +
+                "Values(@CourseCode,@CourseName,@Description,@CreditsHours,@ClassID,@TeacherID,@AcademicYear,@IsActive) " +
                 "Select SCOPE_IDENTITY()";
             SqlCommand Command = new SqlCommand(Query, Connection);
             Command.Parameters.AddWithValue("@CourseCode", CourseCode);
@@ -111,7 +111,7 @@ namespace DataAccessLayer_SchoolProject
                 "       TeacherID = @TeacherID," +
                 "       AcademicYear = @AcademicYear," +
                 "       IsActive = @IsActive" +
-                "where CourseID = @CourseID";
+                " where CourseID = @CourseID";
             SqlCommand Command = new SqlCommand(Query, Connection);
             Command.Parameters.AddWithValue("@CourseCode", CourseCode);
             Command.Parameters.AddWithValue("@CourseName", CourseName);

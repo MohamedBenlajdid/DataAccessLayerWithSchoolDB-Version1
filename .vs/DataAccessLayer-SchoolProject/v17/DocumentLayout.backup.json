@@ -3,33 +3,35 @@
   "WorkspaceRootPath": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clsteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clsstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_attendences.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clsattendence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\mainmenueschoolfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clspayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\loginscreenfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clsperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_fees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|d:\\winformproj\\dataaccesslayer-schoolproject\\clspaymentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clspaymentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_fees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clspaymentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clspaymentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_timetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_teachers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsfeesdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clsfeesdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clsfee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clscourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clsgrade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
@@ -38,20 +40,187 @@
       "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clsexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|d:\\winformproj\\dataaccesslayer-schoolproject\\clsgradesdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clsstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsgradesdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clsgradesdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|d:\\winformproj\\dataaccesslayer-schoolproject\\clsfeesdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clsfeesdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_grades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\loginscreenfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsexamdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clsexamdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_exams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_exams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\mainmenueschoolfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_timetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clstimetabledataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clstimetabledataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clstimetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_grades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_attendences.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clsattendence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsattendencedataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clsattendencedataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsclassdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clsclassdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsenrollmentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clsenrollmentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsenrollmentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clsenrollmentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clsenrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_enrollments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_enrollments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_classes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clsclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_classes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_courses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clscourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clscoursedataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clscoursedataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsclassdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clsclassdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_courses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clscoursedataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clscoursedataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_payments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_classes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_payments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clsteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clsperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clspayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsattendencedataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clsattendencedataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clspaymentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clspaymentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_payments.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_teachers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_studentslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsteacherdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clsteacherdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clspersondataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clspersondataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsteacherdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clsteacherdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_studentslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsstudentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clsstudentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2F12D4-ED0A-40C4-871A-5B39FDD5C4BE}|..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj|d:\\winformproj\\schoolmanagementsys-presentaionlayer\\uc_students.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clspersondataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clspersondataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsdataaccesspath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clsdataaccesspath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsdataaccesspath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clsdataaccesspath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clspaymentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clspaymentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsfeesdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clsfeesdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|d:\\winformproj\\dataaccesslayer-schoolproject\\clsexamdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clsexamdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsexamdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -62,57 +231,8 @@
       "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clsgradesdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clstimetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clsenrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{10A32BA3-C8F4-4AF9-933C-83F3631D71EB}|..\\BusinessLogicLayer\\BusinessLogicLayer_SchoolProject.csproj|d:\\winformproj\\businesslogiclayer\\clsclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clspersondataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clspersondataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clspersondataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clspersondataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clstimetabledataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer_SchoolProject.csproj|solutionrelative:clstimetabledataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clstimetabledataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clstimetabledataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsteacherdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clsteacherdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsstudentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clsstudentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsenrollmentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clsenrollmentdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsdataaccesspath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clsdataaccesspath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clscoursedataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clscoursedataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsclassdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clsclassdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsattendencedataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC97225C-C9D2-4AE2-A5D2-33D8A21FE4E7}|DataAccessLayer-SchoolProject.csproj|solutionrelative:clsattendencedataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -122,163 +242,33 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 18,
+          "SelectedChildIndex": 41,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "clsPersonDataAccess.cs",
-              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsPersonDataAccess.cs",
-              "RelativeDocumentMoniker": "clsPersonDataAccess.cs",
-              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsPersonDataAccess.cs",
-              "RelativeToolTip": "clsPersonDataAccess.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAALoAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "MainMenueSchoolFrm.cs [Design]",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\MainMenueSchoolFrm.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\MainMenueSchoolFrm.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\MainMenueSchoolFrm.cs [Design]",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\MainMenueSchoolFrm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-27T10:41:35.503Z",
-              "IsPinned": true
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "clsPaymentDataAccess.cs",
-              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsPaymentDataAccess.cs",
-              "RelativeDocumentMoniker": "clsPaymentDataAccess.cs",
-              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsPaymentDataAccess.cs",
-              "RelativeToolTip": "clsPaymentDataAccess.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAYwFcAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T16:47:11.381Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-02T11:23:14.424Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "clsPayment.cs",
-              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsPayment.cs",
-              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsPayment.cs",
-              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsPayment.cs",
-              "RelativeToolTip": "..\\BusinessLogicLayer\\clsPayment.cs",
-              "ViewState": "AgIAAEAAAACAZmZmZmYgwE8AAAAaAAAAAAAAAA==",
+              "Title": "LoginScreenFrm.cs [Design]",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\LoginScreenFrm.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\LoginScreenFrm.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\LoginScreenFrm.cs [Design]",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\LoginScreenFrm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T16:40:43.531Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "clsFee.cs",
-              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsFee.cs",
-              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsFee.cs",
-              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsFee.cs",
-              "RelativeToolTip": "..\\BusinessLogicLayer\\clsFee.cs",
-              "ViewState": "AgIAACQAAACgmZmZmZkzwHIAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T16:11:41.332Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "clsFeesDataAccess.cs",
-              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsFeesDataAccess.cs",
-              "RelativeDocumentMoniker": "clsFeesDataAccess.cs",
-              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsFeesDataAccess.cs",
-              "RelativeToolTip": "clsFeesDataAccess.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAABCAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T15:46:15.757Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "clsExamDataAccess.cs",
-              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsExamDataAccess.cs",
-              "RelativeDocumentMoniker": "clsExamDataAccess.cs",
-              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsExamDataAccess.cs",
-              "RelativeToolTip": "clsExamDataAccess.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T15:45:22.983Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "clsGradesDataAccess.cs",
-              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsGradesDataAccess.cs",
-              "RelativeDocumentMoniker": "clsGradesDataAccess.cs",
-              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsGradesDataAccess.cs",
-              "RelativeToolTip": "clsGradesDataAccess.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T15:45:04.559Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "clsGrade.cs",
-              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsGrade.cs",
-              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsGrade.cs",
-              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsGrade.cs",
-              "RelativeToolTip": "..\\BusinessLogicLayer\\clsGrade.cs",
-              "ViewState": "AgIAABQAAACAZmZmZmYiwEcAAAA/AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T15:38:48.866Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "clsExam.cs",
-              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsExam.cs",
-              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsExam.cs",
-              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsExam.cs",
-              "RelativeToolTip": "..\\BusinessLogicLayer\\clsExam.cs",
-              "ViewState": "AgIAADEAAAAAzczMzMwswE4AAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T15:17:34.398Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "clsTimeTable.cs",
-              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsTimeTable.cs",
-              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsTimeTable.cs",
-              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsTimeTable.cs",
-              "RelativeToolTip": "..\\BusinessLogicLayer\\clsTimeTable.cs",
-              "ViewState": "AgIAABAAAACAZmZmZmYWwFcAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T14:51:00.653Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "clsAttendence.cs",
-              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsAttendence.cs",
-              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsAttendence.cs",
-              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsAttendence.cs",
-              "RelativeToolTip": "..\\BusinessLogicLayer\\clsAttendence.cs",
-              "ViewState": "AgIAADIAAAAAaGZmZmbmvzwAAAA1AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T14:30:26.914Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "clsEnrollment.cs",
-              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsEnrollment.cs",
-              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsEnrollment.cs",
-              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsEnrollment.cs",
-              "RelativeToolTip": "..\\BusinessLogicLayer\\clsEnrollment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T14:00:33.741Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-02T08:48:13.358Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Bookmark",
@@ -290,45 +280,422 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "clsCourse.cs",
-              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsCourse.cs",
-              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsCourse.cs",
-              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsCourse.cs",
-              "RelativeToolTip": "..\\BusinessLogicLayer\\clsCourse.cs",
-              "ViewState": "AgIAACUAAAAAzczMzMwcwF8AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "UC_TimeTable.cs [Design]",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_TimeTable.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_TimeTable.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_TimeTable.cs [Design]",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_TimeTable.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T12:01:35.605Z",
+              "WhenOpened": "2025-10-04T22:19:41.14Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UC_Teachers.cs [Design]",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Teachers.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Teachers.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Teachers.cs [Design]",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Teachers.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T17:15:05.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "UC_StudentsList.cs [Design]",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_StudentsList.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_StudentsList.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_StudentsList.cs [Design]",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_StudentsList.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T15:42:43.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "UC_Students.cs [Design]",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Students.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Students.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Students.cs [Design]",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Students.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T16:01:09.417Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UC_Payments.cs [Design]",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Payments.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Payments.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Payments.cs [Design]",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Payments.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T23:24:09.78Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UC_Grades.cs [Design]",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Grades.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Grades.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Grades.cs [Design]",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Grades.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T23:05:20.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UC_Fees.cs [Design]",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Fees.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Fees.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Fees.cs [Design]",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Fees.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T23:13:09.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UC_Fees.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Fees.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Fees.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Fees.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Fees.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:10:21.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UC_Exams.cs [Design]",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Exams.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Exams.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Exams.cs [Design]",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Exams.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T22:48:24.643Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UC_Enrollments.cs [Design]",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Enrollments.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Enrollments.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Enrollments.cs [Design]",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Enrollments.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T22:34:07.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UC_Courses.cs [Design]",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Courses.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Courses.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Courses.cs [Design]",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Courses.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T17:26:04.386Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UC_Classes.cs [Design]",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Classes.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Classes.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Classes.cs [Design]",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Classes.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T21:51:08.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UC_Attendences.cs [Design]",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Attendences.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Attendences.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Attendences.cs [Design]",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Attendences.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T22:06:12.832Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "clsEnrollmentDataAccess.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsEnrollmentDataAccess.cs",
+              "RelativeDocumentMoniker": "clsEnrollmentDataAccess.cs",
+              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsEnrollmentDataAccess.cs",
+              "RelativeToolTip": "clsEnrollmentDataAccess.cs",
+              "ViewState": "AgIAAAoAAAAANTMzMzMLwFoAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T22:44:21.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "clsClassDataAccess.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsClassDataAccess.cs",
+              "RelativeDocumentMoniker": "clsClassDataAccess.cs",
+              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsClassDataAccess.cs",
+              "RelativeToolTip": "clsClassDataAccess.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwv4wAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T22:09:35.374Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "clsClass.cs",
-              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsClass.cs",
-              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsClass.cs",
-              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsClass.cs",
-              "RelativeToolTip": "..\\BusinessLogicLayer\\clsClass.cs",
-              "ViewState": "AgIAAFAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 38,
+              "Title": "clsCourseDataAccess.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsCourseDataAccess.cs",
+              "RelativeDocumentMoniker": "clsCourseDataAccess.cs",
+              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsCourseDataAccess.cs",
+              "RelativeToolTip": "clsCourseDataAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwI4AAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T22:53:32.23Z",
+              "WhenOpened": "2025-10-07T21:00:17.892Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "clsTimeTableDataAccess.cs",
-              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsTimeTableDataAccess.cs",
-              "RelativeDocumentMoniker": "clsTimeTableDataAccess.cs",
-              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsTimeTableDataAccess.cs",
-              "RelativeToolTip": "clsTimeTableDataAccess.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAALcAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 44,
+              "Title": "UC_Classes.Designer.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Classes.Designer.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Classes.Designer.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Classes.Designer.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Classes.Designer.cs",
+              "ViewState": "AgIAACEBAAAAMzMzMzMbwCIBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T18:28:42.996Z"
+              "WhenOpened": "2025-10-07T20:47:40.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UC_Grades.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Grades.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Grades.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Grades.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Grades.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAIAwwHAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:11:54.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UC_Exams.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Exams.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Exams.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Exams.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Exams.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAcwGoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T18:58:37.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UC_Enrollments.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Enrollments.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Enrollments.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Enrollments.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Enrollments.cs",
+              "ViewState": "AgIAAF8AAAAAzszMzMwMwHQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T18:27:27.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UC_Attendences.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Attendences.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Attendences.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Attendences.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Attendences.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAMwHwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T18:16:24.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UC_Classes.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Classes.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Classes.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Classes.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Classes.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAIAwwMIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T18:07:04.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "clsAttendenceDataAccess.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsAttendenceDataAccess.cs",
+              "RelativeDocumentMoniker": "clsAttendenceDataAccess.cs",
+              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsAttendenceDataAccess.cs",
+              "RelativeToolTip": "clsAttendenceDataAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T17:08:42.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "UC_Payments.Designer.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Payments.Designer.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Payments.Designer.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Payments.Designer.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Payments.Designer.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAnwGQAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T22:35:54.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "UC_Payments.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Payments.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Payments.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Payments.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Payments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T13:11:47.41Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 20,
+              "Title": "UC_TimeTable.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_TimeTable.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_TimeTable.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_TimeTable.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_TimeTable.cs",
+              "ViewState": "AgIAAFUAAADAmJmZmZkjwFMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T11:03:01.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "clsTeacherDataAccess.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsTeacherDataAccess.cs",
+              "RelativeDocumentMoniker": "clsTeacherDataAccess.cs",
+              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsTeacherDataAccess.cs",
+              "RelativeToolTip": "clsTeacherDataAccess.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwHYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T02:35:21.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "UC_Teachers.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Teachers.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Teachers.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Teachers.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Teachers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T01:17:29.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UC_Courses.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Courses.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Courses.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Courses.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Courses.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAMwKsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T17:33:04.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "UC_StudentsList.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_StudentsList.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_StudentsList.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_StudentsList.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_StudentsList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T15:45:45.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "clsStudentDataAccess.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsStudentDataAccess.cs",
+              "RelativeDocumentMoniker": "clsStudentDataAccess.cs",
+              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsStudentDataAccess.cs",
+              "RelativeToolTip": "clsStudentDataAccess.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwNoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T15:02:51.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "clsDataAccessPath.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsDataAccessPath.cs",
+              "RelativeDocumentMoniker": "clsDataAccessPath.cs",
+              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsDataAccessPath.cs",
+              "RelativeToolTip": "clsDataAccessPath.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T22:53:28.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "UC_Students.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Students.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Students.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Students.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Students.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAO0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T16:15:04.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "UC_Students.Designer.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Students.Designer.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\UC_Students.Designer.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\UC_Students.Designer.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\UC_Students.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:06:07.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
               "Title": "clsPersonDataAccess.cs",
               "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsPersonDataAccess.cs",
               "RelativeDocumentMoniker": "clsPersonDataAccess.cs",
@@ -336,37 +703,267 @@
               "RelativeToolTip": "clsPersonDataAccess.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAALoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T18:28:04.017Z"
+              "WhenOpened": "2025-09-27T10:41:35.503Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "clsTeacher.cs",
-              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsTeacher.cs",
-              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsTeacher.cs",
-              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsTeacher.cs*",
-              "RelativeToolTip": "..\\BusinessLogicLayer\\clsTeacher.cs*",
-              "ViewState": "AgIAAA8AAAAAAAAAAIAzwCMAAAAIAAAAAAAAAA==",
+              "DocumentIndex": 19,
+              "Title": "MainMenueSchoolFrm.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\MainMenueSchoolFrm.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\MainMenueSchoolFrm.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\MainMenueSchoolFrm.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\MainMenueSchoolFrm.cs",
+              "ViewState": "AgIAAL8BAAAAAAAAAAAcwNEBAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T18:13:21.263Z",
+              "WhenOpened": "2025-10-02T11:29:50.78Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 15,
+              "Title": "LoginScreenFrm.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\LoginScreenFrm.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\LoginScreenFrm.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\LoginScreenFrm.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\LoginScreenFrm.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAASwE4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:54:56.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\Program.cs",
+              "RelativeDocumentMoniker": "..\\SchoolManagementSys-PresentaionLayer\\Program.cs",
+              "ToolTip": "D:\\WinFormProj\\SchoolManagementSys-PresentaionLayer\\Program.cs",
+              "RelativeToolTip": "..\\SchoolManagementSys-PresentaionLayer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:26:44.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "clsPaymentDataAccess.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsPaymentDataAccess.cs",
+              "RelativeDocumentMoniker": "clsPaymentDataAccess.cs",
+              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsPaymentDataAccess.cs",
+              "RelativeToolTip": "clsPaymentDataAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwHsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:47:11.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "clsPayment.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsPayment.cs",
+              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsPayment.cs",
+              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsPayment.cs",
+              "RelativeToolTip": "..\\BusinessLogicLayer\\clsPayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:40:43.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "clsFee.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsFee.cs",
+              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsFee.cs",
+              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsFee.cs",
+              "RelativeToolTip": "..\\BusinessLogicLayer\\clsFee.cs",
+              "ViewState": "AgIAACMAAABAZmZmZmYUwDoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:11:41.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "clsFeesDataAccess.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsFeesDataAccess.cs",
+              "RelativeDocumentMoniker": "clsFeesDataAccess.cs",
+              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsFeesDataAccess.cs",
+              "RelativeToolTip": "clsFeesDataAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:46:15.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "clsExamDataAccess.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsExamDataAccess.cs",
+              "RelativeDocumentMoniker": "clsExamDataAccess.cs",
+              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsExamDataAccess.cs",
+              "RelativeToolTip": "clsExamDataAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:45:22.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "clsGradesDataAccess.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsGradesDataAccess.cs",
+              "RelativeDocumentMoniker": "clsGradesDataAccess.cs",
+              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsGradesDataAccess.cs",
+              "RelativeToolTip": "clsGradesDataAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:45:04.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "clsGrade.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsGrade.cs",
+              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsGrade.cs",
+              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsGrade.cs",
+              "RelativeToolTip": "..\\BusinessLogicLayer\\clsGrade.cs",
+              "ViewState": "AgIAAAwAAAAAMzMzMzMVwCkAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:38:48.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "clsExam.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsExam.cs",
+              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsExam.cs",
+              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsExam.cs",
+              "RelativeToolTip": "..\\BusinessLogicLayer\\clsExam.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAqwDcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:17:34.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "clsTimeTable.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsTimeTable.cs",
+              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsTimeTable.cs",
+              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsTimeTable.cs",
+              "RelativeToolTip": "..\\BusinessLogicLayer\\clsTimeTable.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwDkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T14:51:00.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "clsAttendence.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsAttendence.cs",
+              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsAttendence.cs",
+              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsAttendence.cs",
+              "RelativeToolTip": "..\\BusinessLogicLayer\\clsAttendence.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAMwGIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T14:30:26.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "clsEnrollment.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsEnrollment.cs",
+              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsEnrollment.cs",
+              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsEnrollment.cs",
+              "RelativeToolTip": "..\\BusinessLogicLayer\\clsEnrollment.cs",
+              "ViewState": "AgIAAAwAAACAZmZmZmYqwDgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T14:00:33.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "clsCourse.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsCourse.cs",
+              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsCourse.cs",
+              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsCourse.cs",
+              "RelativeToolTip": "..\\BusinessLogicLayer\\clsCourse.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAMwHMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:01:35.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "clsClass.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsClass.cs",
+              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsClass.cs",
+              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsClass.cs",
+              "RelativeToolTip": "..\\BusinessLogicLayer\\clsClass.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAhwEAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T22:53:32.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "clsTimeTableDataAccess.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsTimeTableDataAccess.cs",
+              "RelativeDocumentMoniker": "clsTimeTableDataAccess.cs",
+              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsTimeTableDataAccess.cs",
+              "RelativeToolTip": "clsTimeTableDataAccess.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAALcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:28:42.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "clsPersonDataAccess.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsPersonDataAccess.cs",
+              "RelativeDocumentMoniker": "clsPersonDataAccess.cs",
+              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsPersonDataAccess.cs",
+              "RelativeToolTip": "clsPersonDataAccess.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAALoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:28:04.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "clsTeacher.cs",
+              "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsTeacher.cs",
+              "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsTeacher.cs",
+              "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsTeacher.cs",
+              "RelativeToolTip": "..\\BusinessLogicLayer\\clsTeacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:13:21.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "clsStudent.cs",
               "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsStudent.cs",
               "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsStudent.cs",
               "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsStudent.cs",
               "RelativeToolTip": "..\\BusinessLogicLayer\\clsStudent.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAIA7wC8AAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAC0AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-29T17:39:55.113Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 67,
               "Title": "clsGradesDataAccess.cs",
               "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsGradesDataAccess.cs",
               "RelativeDocumentMoniker": "clsGradesDataAccess.cs",
@@ -378,20 +975,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 47,
               "Title": "clsPerson.cs",
               "DocumentMoniker": "D:\\WinFormProj\\BusinessLogicLayer\\clsPerson.cs",
               "RelativeDocumentMoniker": "..\\BusinessLogicLayer\\clsPerson.cs",
               "ToolTip": "D:\\WinFormProj\\BusinessLogicLayer\\clsPerson.cs",
               "RelativeToolTip": "..\\BusinessLogicLayer\\clsPerson.cs",
-              "ViewState": "AgIAADwAAACAMzMzMzMrwFsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-28T14:00:57.331Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 66,
               "Title": "clsExamDataAccess.cs",
               "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsExamDataAccess.cs",
               "RelativeDocumentMoniker": "clsExamDataAccess.cs",
@@ -403,7 +1000,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 65,
               "Title": "clsFeesDataAccess.cs",
               "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsFeesDataAccess.cs",
               "RelativeDocumentMoniker": "clsFeesDataAccess.cs",
@@ -415,7 +1012,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 68,
               "Title": "clsTimeTableDataAccess.cs",
               "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsTimeTableDataAccess.cs",
               "RelativeDocumentMoniker": "clsTimeTableDataAccess.cs",
@@ -427,7 +1024,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 64,
               "Title": "clsPaymentDataAccess.cs",
               "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsPaymentDataAccess.cs",
               "RelativeDocumentMoniker": "clsPaymentDataAccess.cs",
@@ -439,7 +1036,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 49,
               "Title": "clsAttendenceDataAccess.cs",
               "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsAttendenceDataAccess.cs",
               "RelativeDocumentMoniker": "clsAttendenceDataAccess.cs",
@@ -451,7 +1048,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 29,
               "Title": "clsEnrollmentDataAccess.cs",
               "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsEnrollmentDataAccess.cs",
               "RelativeDocumentMoniker": "clsEnrollmentDataAccess.cs",
@@ -463,7 +1060,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 41,
               "Title": "clsCourseDataAccess.cs",
               "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsCourseDataAccess.cs",
               "RelativeDocumentMoniker": "clsCourseDataAccess.cs",
@@ -475,7 +1072,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 39,
               "Title": "clsClassDataAccess.cs",
               "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsClassDataAccess.cs",
               "RelativeDocumentMoniker": "clsClassDataAccess.cs",
@@ -487,7 +1084,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 56,
               "Title": "clsTeacherDataAccess.cs",
               "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsTeacherDataAccess.cs",
               "RelativeDocumentMoniker": "clsTeacherDataAccess.cs",
@@ -499,19 +1096,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "clsStudentDataAccess.cs",
-              "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsStudentDataAccess.cs",
-              "RelativeDocumentMoniker": "clsStudentDataAccess.cs",
-              "ToolTip": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsStudentDataAccess.cs",
-              "RelativeToolTip": "clsStudentDataAccess.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAUwNoAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-27T12:15:08.3Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 63,
               "Title": "clsDataAccessPath.cs",
               "DocumentMoniker": "D:\\WinFormProj\\DataAccessLayer-SchoolProject\\clsDataAccessPath.cs",
               "RelativeDocumentMoniker": "clsDataAccessPath.cs",

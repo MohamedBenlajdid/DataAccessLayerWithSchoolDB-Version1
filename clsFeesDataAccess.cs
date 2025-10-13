@@ -26,11 +26,11 @@ namespace DataAccessLayer_SchoolProject
                 {
                     IsFound = true;
                     StudentID = (int)Reader["StudentID"];
-                    Amount = (double)Reader["Amount"];
+                    Amount = Convert.ToDouble(Reader["Amount"].ToString());
                     DueDate = (DateTime)Reader["DueDate"];
                     PaymentDate = (DateTime)Reader["PaymentDate"];
                     Status = (string)Reader["Status"];
-                    PaymentID = (int)Reader["PaymentID"];
+                    PaymentID = int.Parse(Reader["PaymentID"].ToString());
                     
                 }
                 else
@@ -57,8 +57,8 @@ namespace DataAccessLayer_SchoolProject
         {
             int FeeID = -1;
             SqlConnection Connection = new SqlConnection(clsDataAccessPath.ConnectionString);
-            string Query = "Insert into Fees(StudentID,Amount,DueDate,PaymentDate,Status,PaymentID)" +
-                "Values(@StudentID,@Amount,@DueDate,@PaymentDate,@Status,@PaymentID)" +
+            string Query = "Insert into Fees(StudentID,Amount,DueDate,PaymentDate,Status,PaymentID) " +
+                "Values(@StudentID,@Amount,@DueDate,@PaymentDate,@Status,@PaymentID) " +
                 "Select SCOPE_IDENTITY()";
 
             SqlCommand Command = new SqlCommand(Query, Connection);
@@ -100,12 +100,12 @@ namespace DataAccessLayer_SchoolProject
             int RowsAffected = 0;
             SqlConnection Connection = new SqlConnection(clsDataAccessPath.ConnectionString);
             string Query = "Update Fees " +
-                "set    StudentID = @StudentID," +
+                " set    StudentID = @StudentID," +
                 "       Amount = @Amount," +
                 "       DueDate = @DueDate," +
                 "       PaymentDate = @PaymentDate," +
                 "       Status = @Status," +
-                "       PaymentID = @PaymentID" +
+                "       PaymentID = @PaymentID " +
                 "where FeeID = @FeeID";
             SqlCommand Command = new SqlCommand(Query, Connection);
             Command.Parameters.AddWithValue("@StudentID", StudentID);

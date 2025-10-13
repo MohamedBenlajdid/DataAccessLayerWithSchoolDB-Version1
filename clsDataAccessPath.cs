@@ -8,6 +8,6 @@ namespace DataAccessLayer_SchoolProject
 {
     static class clsDataAccessPath
     {
-        public static string ConnectionString = "Server.;database:School_DB;User Id ='sa';Password =123456;";
+        public static string ConnectionString = "Server=.;Database=School_DB;User Id=sa;Password=123456;";
     }
 }

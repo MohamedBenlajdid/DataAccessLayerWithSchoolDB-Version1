@@ -10,7 +10,7 @@ namespace DataAccessLayer_SchoolProject
 {
     public class clsGradesDataAccess
     {
-        public static bool GetGradeInfoByID(int GradeID, ref int ExamID, ref int StudentID, ref double MarkObtenaid)
+        public static bool GetGradeInfoByID(int GradeID, ref int ExamID, ref int StudentID, ref double MarkObtained)
         {
             bool IsFound = false;
             SqlConnection Connection = new SqlConnection(clsDataAccessPath.ConnectionString);
@@ -26,7 +26,7 @@ namespace DataAccessLayer_SchoolProject
                     IsFound = true;
                     ExamID = (int)Reader["ExamID"];
                     StudentID = (int)Reader["StudentID"];
-                    MarkObtenaid = (double)Reader["MarkObtenaid"];
+                    MarkObtained = int.Parse(Reader["MarkObtained"].ToString());
                     
                 }
                 else
@@ -48,17 +48,17 @@ namespace DataAccessLayer_SchoolProject
             return IsFound;
         }
 
-        public static int AddNewGrade(int ExamID,  int StudentID,  double MarkObtenaid)
+        public static int AddNewGrade(int ExamID,  int StudentID,  double MarkObtained)
         {
             int GradeID = -1;
             SqlConnection Connection = new SqlConnection(clsDataAccessPath.ConnectionString);
-            string Query = "Insert into Grades(ExamID,StudentID,MarkObtenaid)" +
-                "Values(@ExamID,@StudentID,@MarkObtenaid)" +
+            string Query = "Insert into Grades(ExamID,StudentID,MarkObtained) " +
+                "Values(@ExamID,@StudentID,@MarkObtained) " +
                 "Select SCOPE_IDENTITY()";
             SqlCommand Command = new SqlCommand(Query, Connection);
             Command.Parameters.AddWithValue("@ExamID", ExamID);
             Command.Parameters.AddWithValue("@StudentID", StudentID);
-            Command.Parameters.AddWithValue("@MarkObtenaid", MarkObtenaid);
+            Command.Parameters.AddWithValue("@MarkObtained", MarkObtained);
             
             try
             {
@@ -85,19 +85,19 @@ namespace DataAccessLayer_SchoolProject
             return GradeID;
         }
 
-        public static bool UpdateGrade(int GradeID, int ExamID,  int StudentID,  double MarkObtenaid)
+        public static bool UpdateGrade(int GradeID, int ExamID,  int StudentID,  double MarkObtained)
         {
             int RowsAffected = 0;
             SqlConnection Connection = new SqlConnection(clsDataAccessPath.ConnectionString);
             string Query = "Update Grades " +
                 "set    ExamID = @ExamID," +
                 "       StudentID = @StudentID," +
-                "       MarkObtenaid = @MarkObtenaid" +
-                "where GradeID = @GradeID";
+                "       MarkObtained = @MarkObtained " +
+                " where GradeID = @GradeID";
             SqlCommand Command = new SqlCommand(Query, Connection);
             Command.Parameters.AddWithValue("@ExamID", ExamID);
             Command.Parameters.AddWithValue("@StudentID", StudentID);
-            Command.Parameters.AddWithValue("@MarkObtenaid", MarkObtenaid);
+            Command.Parameters.AddWithValue("@MarkObtained", MarkObtained);
             Command.Parameters.AddWithValue("@GradeID", GradeID);
             
             try

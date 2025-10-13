@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "..\\SchoolManagementSys-PresentaionLayer\\SchoolManagementSys-PresentaionLayer.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

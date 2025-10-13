@@ -25,10 +25,10 @@ namespace DataAccessLayer_SchoolProject
                 if (Reader.Read())
                 {
                     IsFound = true;
-                    StudentID = (string)Reader["StudentID"];
+                    StudentID = (int)Reader["StudentID"];
                     PaymentDate = (DateTime)Reader["PaymentDate"];
-                    Amount = (double)Reader["Amount"];
-                    
+                    Amount = Convert.ToDouble(Reader["Amount"]);
+
                 }
                 else
                 {

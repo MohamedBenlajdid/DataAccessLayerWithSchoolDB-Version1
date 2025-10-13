@@ -17,7 +17,7 @@ namespace DataAccessLayer_SchoolProject
         {
             bool IsFound = false;
             SqlConnection Connection = new SqlConnection(clsDataAccessPath.ConnectionString);
-            string Query = "Select ClassName,Section,RoomNumber,TeacherID,AcademicYear,Capacity,Remarks)" +
+            string Query = "Select ClassName,Section,RoomNumber,TeacherID,AcademicYear,Capacity,Remarks " +
                 " from Classes where ClassID = @ClassID";
             SqlCommand Command = new SqlCommand(Query, Connection);
             Command.Parameters.AddWithValue("@ClassID", ClassID);
@@ -110,7 +110,7 @@ namespace DataAccessLayer_SchoolProject
                 "       AcademicYear = @AcademicYear," +
                 "       Capacity = @Capacity," +
                 "       Remarks = @Remarks" +
-                "where ClassID = @ClassID";
+                " where ClassID = @ClassID";
             SqlCommand Command = new SqlCommand(Query, Connection);
             Command.Parameters.AddWithValue("@ClassName", ClassName);
             Command.Parameters.AddWithValue("@Section", Section);

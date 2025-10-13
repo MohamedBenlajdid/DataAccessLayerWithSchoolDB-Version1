@@ -30,7 +30,7 @@ namespace DataAccessLayer_SchoolProject
                     PersonID = (int)Reader["PersonID"];
                     HireDate = (DateTime)Reader["HireDate"];
                     SubjectSpecialization = (string)Reader["SubjectSpecialization"];
-                    Salary = (double)Reader["Salary"];
+                    Salary =( Reader["Salary"] == DBNull.Value ? 0.0 : Convert.ToDouble(Reader["Salary"]));
                 }
                 else
                 {
@@ -87,7 +87,7 @@ namespace DataAccessLayer_SchoolProject
         {
             int RowsAffecte = 0;
             SqlConnection Connection = new SqlConnection (clsDataAccessPath.ConnectionString);
-            string Query = "Update Teachers" +
+            string Query = "Update Teachers " +
                 "set        PersonID = @PersonID ," +
                 "           HireDate = @HireDate," +
                 "           SubjectSpecialization = @SubjectSpecialization," +

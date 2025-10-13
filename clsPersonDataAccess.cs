@@ -12,7 +12,7 @@ namespace DataAccessLayer_SchoolProject
 {
     public class clsPersonDataAccess
     {
-        public static bool GetPersonInfoByID(int PersonID,ref string FirstName,ref string LastName,ref char Gender,
+        public static bool GetPersonInfoByID(int PersonID,ref string FirstName,ref string LastName,ref string Gender,
             ref DateTime DateOfBirth,ref string Phone,ref string Email,ref string Address)
         {
             bool IsFound = false;
@@ -29,7 +29,7 @@ namespace DataAccessLayer_SchoolProject
                     IsFound = true;
                     FirstName = (string)Reader["FirstName"];
                     LastName = (string)Reader["LastName"];
-                    Gender = (char)Reader["Gender"];
+                    Gender = (string)Reader["Gender"];
                     DateOfBirth = (DateTime)Reader["DateOfBirth"];
                     Phone = (string)Reader["Phone"];
                     Email = (string)Reader["Email"];
@@ -54,7 +54,7 @@ namespace DataAccessLayer_SchoolProject
             return IsFound;
         }
         
-        public static int AddNewPerson(string FirstName,string LastName,char Gender,
+        public static int AddNewPerson(string FirstName,string LastName,string Gender,
             DateTime DateOfBirth ,string Phone,string Email,string Address)
         {
             int PersonID = -1;
@@ -95,7 +95,7 @@ namespace DataAccessLayer_SchoolProject
             return PersonID;
         }
 
-        public static bool UpdatePerson(int PersonID,string FirstName,string LastName,char Gender ,
+        public static bool UpdatePerson(int PersonID,string FirstName,string LastName,string Gender ,
             DateTime DateOfBirth,string Phone,string Email,string Address)
         {
             int RowsAffected = 0;
@@ -107,7 +107,7 @@ namespace DataAccessLayer_SchoolProject
                 "       DateOfBirth = @DateOfBirth," +
                 "       Phone = @Phone," +
                 "       Email = @Email," +
-                "       Address = @Address" +
+                "       Address = @Address " +
                 "where PersonID = @PersonID";
             SqlCommand Command = new SqlCommand (Query,Connection);
             Command.Parameters.AddWithValue("@FirstName", FirstName);

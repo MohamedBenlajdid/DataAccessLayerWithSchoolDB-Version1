@@ -96,11 +96,11 @@ namespace DataAccessLayer_SchoolProject
             int RowsAffected = 0;
             SqlConnection Connection = new SqlConnection(clsDataAccessPath.ConnectionString);
             string Query = "Update Attendences " +
-                "set    StudentID = @StudentID," +
+                " set    StudentID = @StudentID," +
                 "       CourseID = @CourseID," +
                 "       AttendenceDate = @AttendenceDate," +
-                "       Status = @Status" +
-                "where AttendenceID = @AttendenceID";
+                "       Status = @Status " +
+                " where AttendenceID = @AttendenceID";
             SqlCommand Command = new SqlCommand(Query, Connection);
             Command.Parameters.AddWithValue("@StudentID", StudentID);
             Command.Parameters.AddWithValue("@CourseID", CourseID);

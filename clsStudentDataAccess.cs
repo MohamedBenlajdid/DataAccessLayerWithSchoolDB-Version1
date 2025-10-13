@@ -61,7 +61,7 @@ namespace DataAccessLayer_SchoolProject
         {
             bool IsFound = false;
             SqlConnection Connection = new SqlConnection(clsDataAccessPath.ConnectionString);
-            string Query = "Select PersonID,GuardanName,GuardanPhone from Students" +
+            string Query = "Select PersonID,GuardanName,GuardanPhone from Students " +
                 "where StudentID = @StudentID";
             SqlCommand Command = new SqlCommand(Query, Connection);
             Command.Parameters.AddWithValue("@StudentID", StudentID);
@@ -136,10 +136,10 @@ namespace DataAccessLayer_SchoolProject
         {
             int RowsAffected = 0;
             SqlConnection Connection = new SqlConnection(clsDataAccessPath.ConnectionString);
-            string Query = "Update Students" +
+            string Query = "Update Students " +
                 "set  PersonID = @PersonID ," +
                 "     GuardanName = @GuardanName," +
-                "     GuardanPhone = @GuardanPhone" +
+                "     GuardanPhone = @GuardanPhone " +
                 "where StudentID = @StudentID ";
             SqlCommand Command = new SqlCommand(Query, Connection);
             Command.Parameters.AddWithValue("@GuardanName", GuardanName);

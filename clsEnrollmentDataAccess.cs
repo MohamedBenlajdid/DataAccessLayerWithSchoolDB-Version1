@@ -93,13 +93,13 @@ namespace DataAccessLayer_SchoolProject
             int RowsAffecte = 0;
             SqlConnection Connection = new SqlConnection(clsDataAccessPath.ConnectionString);
             string Query = "Update Enrollments" +
-                "set        StudentID = @StudentID ," +
+                " set        StudentID = @StudentID ," +
                 "           CourseID = @CourseID," +
                 "           Status = @Status," +
                 "           EnrollmentDate = @EnrollmentDate," +
                 "           PaymentID = @PaymentID," +
                 "           Remarks = @Remarks " +
-                "where EnrollmentID = @EnrollmentID";
+                " where EnrollmentID = @EnrollmentID";
             SqlCommand Command = new SqlCommand(Query, Connection);
             Command.Parameters.AddWithValue("@StudentID", StudentID);
             Command.Parameters.AddWithValue("@CourseID", CourseID);

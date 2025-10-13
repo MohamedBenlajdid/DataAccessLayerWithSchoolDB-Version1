@@ -29,9 +29,9 @@ namespace DataAccessLayer_SchoolProject
                     CourseID = (int)Reader["CourseID"];
                     TeacherID = (int)Reader["TeacherID"];
                     DayOfWeek = (string)Reader["DayOfWeek"];
-                    StartTime = (DateTime)Reader["StartTime"];
-                    EndTime = (DateTime)Reader["EndTime"];
-                    
+                    StartTime = Reader["StartTime"] != DBNull.Value ? DateTime.Parse(Reader["StartTime"].ToString()) : DateTime.MinValue;
+                    EndTime = Reader["EndTime"] != DBNull.Value ? DateTime.Parse(Reader["EndTime"].ToString()) : DateTime.MinValue;
+
                 }
                 else
                 {
@@ -57,8 +57,8 @@ namespace DataAccessLayer_SchoolProject
         {
             int TimTableID = -1;
             SqlConnection Connection = new SqlConnection(clsDataAccessPath.ConnectionString);
-            string Query = "Insert into Persons(ClassID,CourseID,TeacherID,DayOfWeek,StartTime,EndTime)" +
-                "Values(@ClassID,@CourseID,@TeacherID,@DayOfWeek,@StartTime,@EndTime)" +
+            string Query = "Insert into TimeTable(ClassID,CourseID,TeacherID,DayOfWeek,StartTime,EndTime) " +
+                "Values(@ClassID,@CourseID,@TeacherID,@DayOfWeek,@StartTime,@EndTime) " +
                 "Select SCOPE_IDENTITY()";
             SqlCommand Command = new SqlCommand(Query, Connection);
             Command.Parameters.AddWithValue("@ClassID", ClassID);
@@ -99,13 +99,13 @@ namespace DataAccessLayer_SchoolProject
             int RowsAffected = 0;
             SqlConnection Connection = new SqlConnection(clsDataAccessPath.ConnectionString);
             string Query = "Update TimeTable " +
-                "set    ClassID = @ClassID," +
+                " set    ClassID = @ClassID," +
                 "       CourseID = @CourseID," +
                 "       TeacherID = @TeacherID," +
                 "       DayOfWeek = @DayOfWeek," +
                 "       StartTime = @StartTime," +
-                "       EndTime = @EndTime" +
-                "where TimeTableID = @TimeTableID";
+                "       EndTime = @EndTime " +
+                " where TimeTableID = @TimeTableID";
             SqlCommand Command = new SqlCommand(Query, Connection);
             Command.Parameters.AddWithValue("@ClassID", ClassID);
             Command.Parameters.AddWithValue("@CourseID", CourseID);

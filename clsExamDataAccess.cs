@@ -28,7 +28,7 @@ namespace DataAccessLayer_SchoolProject
                     CourseID = (int)Reader["CourseID"];
                     ExamDate = (DateTime)Reader["ExamDate"];
                     ExamType = (string)Reader["ExamType"];
-                    MaxMarks = (int)Reader["MaxMarks"];
+                    MaxMarks = int.Parse(Reader["MaxMarks"].ToString());
                     
                 }
                 else
@@ -95,16 +95,17 @@ namespace DataAccessLayer_SchoolProject
             int RowsAffected = 0;
             SqlConnection Connection = new SqlConnection(clsDataAccessPath.ConnectionString);
             string Query = "Update Exams " +
-                "set    CourseID = @CourseID," +
+                " set    CourseID = @CourseID," +
                 "       ExamDate = @ExamDate," +
                 "       ExamType = @ExamType," +
-                "       MaxMarks = @MaxMarks" +
-                "where ExamID = @ExamID";
+                "       MaxMarks = @MaxMarks " +
+                " where ExamID = @ExamID";
             SqlCommand Command = new SqlCommand(Query, Connection);
             Command.Parameters.AddWithValue("@CourseID", CourseID);
             Command.Parameters.AddWithValue("@ExamDate", ExamDate);
             Command.Parameters.AddWithValue("@ExamType", ExamType);
             Command.Parameters.AddWithValue("@MaxMarks", MaxMarks);
+            Command.Parameters.AddWithValue("@ExamID", ExamID);
             
             try
             {
